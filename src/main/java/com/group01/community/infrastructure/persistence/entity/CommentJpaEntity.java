@@ -1,4 +1,4 @@
-package com.group01.community.infrastructure.persistence;
+package com.group01.community.infrastructure.persistence.entity;
 
 import com.group01.community.domain.vo.ContentStatus;
 import jakarta.persistence.*;

@@ -1,6 +1,7 @@
-package com.group01.community.infrastructure.persistence;
+package com.group01.community.infrastructure.persistence.repository;
 
 import com.group01.community.domain.vo.ContentStatus;
+import com.group01.community.infrastructure.persistence.entity.PostJpaEntity;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;

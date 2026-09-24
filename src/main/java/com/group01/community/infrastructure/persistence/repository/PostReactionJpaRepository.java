@@ -1,9 +1,10 @@
-package com.group01.community.infrastructure.persistence;
+package com.group01.community.infrastructure.persistence.repository;
 
-import com.group01.community.domain.vo.ReactionType;
+import com.group01.community.infrastructure.persistence.entity.PostReactionId;
+import com.group01.community.infrastructure.persistence.entity.PostReactionJpaEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.jpa.repository.Modifying;
+import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
 import java.util.List;
